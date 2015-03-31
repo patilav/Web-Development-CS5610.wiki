@@ -4,9 +4,8 @@ I wanted to share the project topic with you and
 get the ideas on how can i get the web apis and other related stuff for the same.
 
 Below is just the basic idea which i came up with
---------------------------------------------------------------------------------------------
+
 Online Website for collaboration of Art for all the artists
---------------------------------------------------------------------------------------------
 
 Rather than just exhibiting and admiring each others work as isolated individuals, people can get gather to work on projects.Some of them may have some interesting Music created ,painting, Video or just a poem or an article. Other people can comment watch, like and share this material.
 Additional scope : Individuals with the same interest can add each other in follower list and will get the updates from their friends. and people can buy the products also made by others.
@@ -14,8 +13,8 @@ Additional scope : Individuals with the same interest can add each other in foll
 I am a huge Joseph Gordon-Levitt fan so I used to follow the hit record show.
 This site is inspired by Hit record
 I have performed below experiments using Mongodb and nodejs connection
-														Project : Sign in
-Project : Sign up modal
-Project : Sign up
-Project : Load photo
-Project : Load photo on profile
+* Project : Sign in
+* Project : Sign up modal
+* Project : Sign up
+* Project : Load photo
+* Project : Load photo on profile
